@@ -34,3 +34,10 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## End-to-end testing with Cypress
+
+1. Start the Next.js dev server in one terminal: `npm run dev`.
+2. In another terminal, run the Cypress UI with `npm run cy:open` or headless mode with `npm run cy:run`.
+
+The tests stub the raster API endpoints by default. If you want Cypress to hit a real backend, set `CYPRESS_API_URL` (or `NEXT_PUBLIC_API_BASE`) before launching Cypress so the tests point to the desired server.
